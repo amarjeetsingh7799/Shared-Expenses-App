@@ -1,0 +1,32 @@
+date,description,amount,currency,paid_by,split_type,participants,notes
+2025-02-05,Grocery Shopping,2400,INR,Aisha,equal,"Aisha,Rohan,Priya,Meera",Monthly grocery run
+2025-02-10,Netflix Subscription,600,INR,Rohan,equal,"Aisha,Rohan,Priya,Meera",Monthly Netflix
+2025-02-14,Electricity Bill,1800,INR,Priya,equal,"Aisha,Rohan,Priya,Meera",Feb electricity
+2025-02-20,Dinner at Spice Garden,3200,INR,Meera,equal,"Aisha,Rohan,Priya,Meera",
+2025-02-28,Water Bill,450,INR,Aisha,equal,"Aisha,Rohan,Priya,Meera",
+2025-03-01,Grocery Shopping,2600,INR,Rohan,equal,"Aisha,Rohan,Priya,Meera",
+2025-03-05,Internet Bill,999,INR,Priya,equal,"Aisha,Rohan,Priya,Meera",
+2025-03-10,Dinner at Spice Garden,3200,INR,Meera,equal,"Aisha,Rohan,Priya,Meera",Duplicate entry
+2025-03-15,Electricity Bill,1950,INR,Aisha,equal,"Aisha,Rohan,Priya,Meera",March electricity
+2025-03-20,House Supplies,1200,INR,Rohan,equal,"Aisha,Rohan,Priya,Meera",
+2025-03-25,Rohan settled with Aisha,-2400,INR,Rohan,equal,"Rohan,Aisha",Settlement for Feb
+2025-03-31,Farewell dinner for Meera,4500,INR,Priya,equal,"Aisha,Rohan,Priya,Meera",
+2025-04-02,Grocery Shopping,2800,INR,Aisha,equal,"Aisha,Rohan,Priya",Meera moved out
+2025-04-05,Electricity Bill,1750,INR,Meera,equal,"Aisha,Rohan,Priya,Meera",Meera paid after moving out
+2025-04-10,Netflix Subscription,600,INR,Rohan,equal,"Aisha,Rohan,Priya",
+2025-04-12,Grocery Shopping,2800,INR,Aisha,equal,"Aisha,Rohan,Priya",Possible duplicate
+2025-04-15,Dinner Welcome Sam,3600,INR,Priya,equal,"Aisha,Rohan,Priya,Sam",Sam's welcome dinner
+2025-04-18,House Cleaning,800,INR,Sam,equal,"Aisha,Rohan,Priya,Sam",
+2025-04-20,Water Bill,450,INR,Aisha,equal,"Aisha,Rohan,Priya,Sam",
+2025-04-25,Rohan paid Priya,3000,INR,Rohan,equal,"Rohan,Priya",Transfer to settle up
+2025-05-01,Trip Dinner - New York,85,USD,Dev,equal,"Aisha,Rohan,Priya,Dev",Trip expense in dollars
+2025-05-02,Museum Tickets,120,USD,Aisha,equal,"Aisha,Rohan,Priya,Dev",Trip - dollars
+2025-05-03,Taxi rides,45,USD,Rohan,equal,"Aisha,Rohan,Priya,Dev",Trip taxi
+2025-05-05,Hotel contribution,200,,Priya,equal,"Aisha,Rohan,Priya,Dev",Missing currency
+2025-05-10,Grocery Shopping,0,INR,Aisha,equal,"Aisha,Rohan,Priya,Sam",Zero amount
+2025-05-15,Electricity Bill,1900,INR,Sam,equal,"Aisha,Rohan,Priya,Sam",
+2026-01-01,Future expense,5000,INR,Rohan,equal,"Aisha,Rohan,Priya,Sam",This is future dated
+,Expense with no date,1500,INR,Aisha,equal,"Aisha,Rohan",Missing date field
+2025-05-20,Split test,3000,INR,Priya,exact,"Aisha,Rohan,Priya",Split amounts wrong
+2025-05-22,Percentage test,2000,INR,Aisha,percentage,"Aisha,Rohan,Priya,Sam",
+2025-05-25,Sam's early expense,1200,INR,Sam,equal,"Aisha,Rohan,Priya,Sam",Sam wasn't here yet
